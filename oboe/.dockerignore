@@ -1,0 +1,8 @@
+tmp/
+*.exe
+*.log
+.env
+.air.toml
+bash.cmd
+oboe-mcp
+README.md

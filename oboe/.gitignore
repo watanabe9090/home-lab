@@ -1,0 +1,6 @@
+.env
+.mcp.json
+*.exe
+.vscode
+.claude
+tmp
